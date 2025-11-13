@@ -1,0 +1,163 @@
+/* ===========================
+   CONFIGURACIÓN GLOBAL
+=========================== */
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body.layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f1f1f1;
+}
+
+main {
+    flex: 1;
+    padding: 20px;
+}
+
+/* ===========================
+   MENÚ
+=========================== */
+
+.menu {
+    background: #333;
+    padding: 10px;
+}
+
+.menu ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 8px 16px;
+}
+
+.menu a:hover {
+    color: #ffcc00;
+}
+
+/* ===========================
+   FORMULARIOS
+=========================== */
+
+.contenedor {
+    max-width: 500px;
+    margin: auto;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, textarea, button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+    box-sizing: border-box;
+}
+
+button {
+    margin-top: 20px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+/* ===========================
+   FOOTER STICKY
+=========================== */
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #333;
+    color: white;
+    font-size: 16px;
+}
+/* ===========================
+   BOTONES CON ICONOS
+=========================== */
+
+.btn-volver {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #6c757d;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-bottom: 20px;
+    width: auto !important;
+}
+
+.btn-volver:hover {
+    background: #5a6268;
+}
+
+.icono-volver, .icono-btn {
+    width: 20px;
+    height: 20px;
+}
+
+.botones-inicio {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.btn-inicio {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #3498db;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.btn-inicio:hover {
+    background: #2980b9;
+    color: white;
+}
+
+/* Ajustar botones del formulario para iconos */
+button:not(.btn-volver) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
